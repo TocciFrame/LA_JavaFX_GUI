@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ProgressBar?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Text?>
+
+<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="475.0" prefWidth="400.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.la_javafx_gui.survey_progress_indicator.SurveyProgressIndicatorController">
+   <children>
+      <ProgressBar fx:id="progressBar" prefHeight="25.0" prefWidth="320.0" progress="0.0">
+         <VBox.margin>
+            <Insets bottom="20.0" />
+         </VBox.margin>
+      </ProgressBar>
+      <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Full Name:" />
+      <TextField fx:id="nameField" onKeyReleased="#updateProgressBar">
+         <VBox.margin>
+            <Insets bottom="20.0" />
+         </VBox.margin>
+      </TextField>
+      <Text layoutX="50.0" layoutY="89.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Date of Birth:" />
+      <TextField fx:id="birthField" layoutX="50.0" layoutY="93.0" onKeyReleased="#updateProgressBar">
+         <VBox.margin>
+            <Insets bottom="20.0" />
+         </VBox.margin>
+      </TextField>
+      <Text layoutX="50.0" layoutY="152.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Gender:" />
+      <TextField fx:id="genderField" layoutX="50.0" layoutY="156.0" onKeyReleased="#updateProgressBar">
+         <VBox.margin>
+            <Insets bottom="20.0" />
+         </VBox.margin>
+      </TextField>
+      <Text layoutX="50.0" layoutY="213.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Contact Number:" />
+      <TextField fx:id="numberField" layoutX="50.0" layoutY="218.0" onKeyReleased="#updateProgressBar">
+         <VBox.margin>
+            <Insets bottom="20.0" />
+         </VBox.margin>
+      </TextField>
+      <Text layoutX="50.0" layoutY="277.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Email Address:" />
+      <TextField fx:id="emailField" layoutX="50.0" layoutY="281.0" onKeyReleased="#updateProgressBar">
+         <VBox.margin>
+            <Insets bottom="30.0" />
+         </VBox.margin>
+      </TextField>
+      <VBox alignment="CENTER" prefHeight="50.0" prefWidth="100.0">
+         <children>
+            <Label fx:id="messageLabel">
+               <VBox.margin>
+                  <Insets bottom="10.0" />
+               </VBox.margin>
+            </Label>
+            <Button fx:id="submitButton" mnemonicParsing="false" onAction="#onClickSubmit" text="Submit" />
+         </children>
+      </VBox>
+   </children>
+   <padding>
+      <Insets bottom="20.0" left="40.0" right="40.0" top="20.0" />
+   </padding>
+</VBox>

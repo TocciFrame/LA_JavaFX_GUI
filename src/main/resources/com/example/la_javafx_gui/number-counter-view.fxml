@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox fx:id="counter" alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="150.0" prefWidth="300.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.la_javafx_gui.number_counter.NumberCounterController">
+   <children>
+      <Label id="countLabel" fx:id="countLabel" text="0" />
+      <HBox alignment="CENTER" prefHeight="50.0" prefWidth="100.0">
+         <children>
+            <Button id="decreaseButton" mnemonicParsing="false" onAction="#onClickDecrease" text="Decrease">
+               <HBox.margin>
+                  <Insets right="10.0" />
+               </HBox.margin>
+            </Button>
+            <Button id="increaseButton" mnemonicParsing="false" onAction="#onClickIncrease" text="Increase">
+               <HBox.margin>
+                  <Insets left="10.0" />
+               </HBox.margin>
+            </Button>
+         </children>
+      </HBox>
+   </children>
+</VBox>
